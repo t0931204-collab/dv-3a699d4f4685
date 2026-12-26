@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <meta name="referrer" content="no-referrer" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>حاصد القمر الهائم — الفصل 138 | دافينا 🖤</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #09090b;
+      color: #f4f4f5;
+      font-family: "SF Arabic", "Geeza Pro", "Noto Sans Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(9, 9, 11, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #27272a;
+      padding: 10px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .btn {
+      background: #18181b;
+      color: #f4f4f5;
+      border: 1px solid #3f3f46;
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn-primary { background: #f4f4f5; color: #09090b; border-color: #f4f4f5; }
+    .title-wrap { min-width: 0; }
+    .title { font-size: 14px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sub { font-size: 11px; color: #a1a1aa; }
+    .actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .hero {
+      max-width: 820px;
+      margin: 16px auto;
+      padding: 14px;
+      background: #111114;
+      border: 1px solid #27272a;
+      border-radius: 14px;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+    }
+    .hero img {
+      width: 82px;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid #27272a;
+      flex-shrink: 0;
+    }
+    .hero h1 { margin: 0 0 4px; font-size: 18px; }
+    .hero p { margin: 0; font-size: 12px; color: #a1a1aa; line-height: 1.6; }
+    .badge {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 2px 8px;
+      border-radius: 99px;
+      background: #18181b;
+      border: 1px solid #3f3f46;
+      font-size: 11px;
+      color: #e4e4e7;
+    }
+    #reader {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: max-width 0.2s ease;
+    }
+    #reader.full { max-width: 100%; }
+    #reader.compact { max-width: 560px; }
+    .page-wrap {
+      width: 100%;
+      position: relative;
+      background: #09090b;
+      min-height: 120px;
+    }
+    .page-wrap img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 0;
+      padding: 0;
+    }
+    .page-num {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: rgba(0, 0, 0, 0.72);
+      color: #e4e4e7;
+      font-size: 10px;
+      padding: 2px 7px;
+      border-radius: 6px;
+      pointer-events: none;
+    }
+    footer {
+      max-width: 820px;
+      margin: 24px auto 48px;
+      padding: 16px;
+      text-align: center;
+      font-size: 12px;
+      color: #a1a1aa;
+      border-top: 1px solid #27272a;
+    }
+    #counter { font-variant-numeric: tabular-nums; font-size: 12px; color: #e4e4e7; padding: 0 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <a class="btn" href="../">→ دافينا 🖤</a>
+      <div class="title-wrap">
+        <div class="title">حاصد القمر الهائم — الفصل 138</div>
+        <div class="sub">Reaper of the Drifting Moon · 17 صفحة مترجمة للعربية</div>
+      </div>
+    </div>
+    <div class="actions">
+      <span id="counter">1 / 17</span>
+      <button class="btn" onclick="cycleWidth()" id="wbtn">عرض مريح</button>
+      <button class="btn" onclick="toggleLang()" id="lbtn">عرض الأصلية</button>
+      <button class="btn" onclick="toggleNums()">الأرقام</button>
+      <button class="btn btn-primary" onclick="toggleFull()">ملء الشاشة</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <img src="reaper-138/cover.jpg" alt="حاصد القمر الهائم" />
+    <div>
+      <h1>حاصد القمر الهائم — الفصل 138</h1>
+      <p>في أعماق عالم الجيانغهو، تحذير لكل من يقترب: أبقِ عينيك مفتوحتين جيدًا إن لم ترغب في أن تُسحب إلى الهاوية.</p>
+      <span class="badge">مترجم بالكامل للعربية (57 فقاعة) · بدون إعلانات · المصدر: kingofshojo.com</span>
+    </div>
+  </section>
+
+  <main id="reader"></main>
+
+  <footer>
+    <p>انتهى الفصل 138 (17 / 17 صفحة) من «حاصد القمر الهائم».</p>
+    <p><a class="btn" href="https://kingofshojo.com/reaper-of-the-drifting-moon-chapter-138/" target="_blank" rel="noopener">رابط الفصل في المصدر المعتمد</a> <a class="btn btn-primary" href="../">العودة إلى دافينا</a></p>
+  </footer>
+
+  <script>
+    const TOTAL = 17;
+    const reader = document.getElementById("reader");
+    const counter = document.getElementById("counter");
+    const STORAGE_KEY = "davina_reaper_138_page";
+    let showNums = true;
+    let widthMode = 0;
+    let lang = "ar"; // 0=normal 820, 1=full, 2=compact 560
+
+    const html = [];
+    for (let i = 1; i <= TOTAL; i++) {
+      const pad = String(i).padStart(3, "0");
+      const loading = i <= 2 ? "eager" : "lazy";
+      html.push(
+        `<div class="page-wrap" id="p-${i}" data-page="${i}">` +
+          `<span class="page-num">${i} / ${TOTAL}</span>` +
+          `<img src="${lang==="ar"?"reaper-138-ar":"reaper-138"}/page-${pad}.webp?v=grad4" alt="صفحة ${i} من الفصل 138" loading="${loading}" decoding="async" />` +
+        `</div>`
+      );
+    }
+    reader.innerHTML = html.join("");
+
+    function cycleWidth() {
+      widthMode = (widthMode + 1) % 3;
+      reader.className = widthMode === 1 ? "full" : widthMode === 2 ? "compact" : "";
+      document.getElementById("wbtn").textContent =
+        widthMode === 1 ? "عرض كامل" : widthMode === 2 ? "عرض ضيّق" : "عرض مريح";
+    }
+
+    function toggleLang() {
+      lang = lang === "ar" ? "en" : "ar";
+      document.getElementById("lbtn").textContent = lang === "ar" ? "عرض الأصلية" : "عرض المترجمة";
+      const folder = lang === "ar" ? "reaper-138-ar" : "reaper-138";
+      document.querySelectorAll(".page-wrap img").forEach((img, idx) => {
+        const pad = String(idx + 1).padStart(3, "0");
+        img.src = `${folder}/page-${pad}.webp?v=grad4`;
+      });
+    }
+
+    function toggleNums() {
+      showNums = !showNums;
+      document.querySelectorAll(".page-num").forEach(el => el.style.display = showNums ? "" : "none");
+    }
+
+    function toggleFull() {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
+      else document.exitFullscreen?.();
+    }
+
+    const obs = new IntersectionObserver((entries) => {
+      let best = null;
+      for (const e of entries) {
+        if (e.isIntersecting && (!best || e.intersectionRatio > best.intersectionRatio)) best = e;
+      }
+      if (best) {
+        const p = best.target.getAttribute("data-page");
+        counter.textContent = `${p} / ${TOTAL}`;
+        try { localStorage.setItem(STORAGE_KEY, p); } catch {}
+      }
+    }, { threshold: [0.1, 0.35, 0.6] });
+
+    document.querySelectorAll(".page-wrap").forEach(el => obs.observe(el));
+
+    // Offer resume banner if user stopped earlier past page 1
+    try {
+      const saved = parseInt(localStorage.getItem(STORAGE_KEY) || "1", 10);
+      if (saved > 1 && saved <= TOTAL) {
+        counter.textContent = `${saved} / ${TOTAL}`;
+        setTimeout(() => document.getElementById(`p-${saved}`)?.scrollIntoView({ behavior: "smooth" }), 250);
+      }
+    } catch {}
+  </script>
+</body>
+</html>
